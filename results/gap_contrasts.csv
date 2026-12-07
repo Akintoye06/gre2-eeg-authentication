@@ -1,5 +1,0 @@
-contrast,from,to,delta_accuracy_pp,delta_chance_corrected,comparable_raw_scale
-"Replication gap, SEED (published -> our subject-dependent replication)","Wang et al. (2020), as reported / as published","DE + MLP replication, SEED / subject-dependent",-21.753093555983725,-0.32629640333975574,True
-"Protocol contrast, SEED (same model and data)","DE + MLP replication, SEED / subject-dependent","DE + MLP replication, SEED / subject-disjoint",-21.618527387293092,-0.3242779108093963,True
-"Protocol contrast, TUABEXB (same model and data)","EEGNet, TUABEXB / segment-shuffled","EEGNet, TUABEXB / subject-disjoint",-1.9332902738810418,-0.038665805477620996,True
-"Dataset contrast (SEED -> TUABEXB, both subject-disjoint)","DE + MLP replication, SEED / subject-disjoint","EEGNet, TUABEXB / subject-disjoint",25.695730244732424,0.2955565001782643,False
