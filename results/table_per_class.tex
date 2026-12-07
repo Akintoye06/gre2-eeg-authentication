@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Per-class performance of EEGNet with and without per-channel z-score normalization (recording level; five subject-disjoint test folds pooled, 2993 recordings).}
+\label{tab:perclass}
+\begin{tabular}{lrr}
+\hline
+Metric & With z-score & Without z-score \\
+\hline
+Overall accuracy & 82.02\% & 81.86\% \\
+Normal precision & 0.791 & 0.796 \\
+Normal recall & 0.878 & 0.865 \\
+Normal F1 & 0.832 & 0.829 \\
+Abnormal precision & 0.858 & 0.847 \\
+Abnormal recall & 0.761 & 0.770 \\
+Abnormal F1 & 0.806 & 0.807 \\
+FAR & 23.91\% & 22.96\% \\
+FRR & 12.23\% & 13.48\% \\
+EER & 18.65\% & 18.71\% \\
+AUC & 0.887 & 0.892 \\
+\hline
+\end{tabular}
+\end{table}

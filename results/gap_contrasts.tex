@@ -1,0 +1,10 @@
+\begin{tabular}{lllrrr}
+\toprule
+contrast & from & to & delta\_accuracy\_pp & delta\_chance\_corrected & comparable\_raw\_scale \\
+\midrule
+Replication gap, SEED (published -> our subject-dependent replication) & Wang et al. (2020), as reported / as published & DE + MLP replication, SEED / subject-dependent & -21.75 & -0.33 & True \\
+Protocol contrast, SEED (same model and data) & DE + MLP replication, SEED / subject-dependent & DE + MLP replication, SEED / subject-disjoint & -21.62 & -0.32 & True \\
+Protocol contrast, TUABEXB (same model and data) & EEGNet, TUABEXB / segment-shuffled & EEGNet, TUABEXB / subject-disjoint & -1.93 & -0.04 & True \\
+Dataset contrast (SEED -> TUABEXB, both subject-disjoint) & DE + MLP replication, SEED / subject-disjoint & EEGNet, TUABEXB / subject-disjoint & 25.70 & 0.30 & False \\
+\bottomrule
+\end{tabular}

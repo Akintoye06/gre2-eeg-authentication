@@ -1,0 +1,29 @@
+{
+  "random_window": {
+    "window_mean": 100.0,
+    "window_sd": 0.0,
+    "trial_mean": 100.0,
+    "trial_sd": 0.0,
+    "n_folds": 15
+  },
+  "cross_clip": {
+    "window_mean": 99.84585741811175,
+    "window_sd": 0.10182922283691496,
+    "trial_mean": 100.0,
+    "trial_sd": 0.0,
+    "n_folds": 3
+  },
+  "cross_session": {
+    "window_mean": 70.65627796329035,
+    "window_sd": 8.36637057197514,
+    "trial_mean": 71.55555555555554,
+    "trial_sd": 9.4350716018315,
+    "n_folds": 9
+  },
+  "chance": 6.666666666666667,
+  "random_minus_cross_session_pp": {
+    "diff": 29.343722036709664,
+    "ci_low": 26.464937338470907,
+    "ci_high": 32.22716564180321
+  }
+}
